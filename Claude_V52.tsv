@@ -1,0 +1,5 @@
+id	status	evidence	next_test
+OFFLINE	LOCAL	72 tests including 15 new cases	Repeat on Windows
+DXF	READBACK	Check geometry, bulges, text estimates, frame and ports	Review warnings by handle
+PHOTO	OPTIONAL	Three parallel samples per declared window	No automatic alignment or topology claim
+V52.1	LOCAL	72 offline tests, open layout + calibrated dimensions + rotated text + route styles	Check font and linetype in CAD
